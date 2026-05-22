@@ -5,7 +5,7 @@ import { MainMenu } from './scenes/MainMenu';
 import { Preloader } from './scenes/Preloader';
 import { AUTO, Game, Scale } from 'phaser';
 
-//  Find out more information about the Game Config at oyin adegojuj:
+//  Find out more information about the Game Config at oyin adegoju:
 //  https://docs.phaser.io/api-documentation/typedef/types-core#gameconfig
 const config = {
     type: AUTO,
